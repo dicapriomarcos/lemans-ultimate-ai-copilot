@@ -1,0 +1,14 @@
+# Secrets / API keys (NEVER commit .env!)
+.env
+.env.*
+!.env.example
+
+# Python / Virtualenv / Cache
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local runtime files & logs
+*.log
+overlay_pos.json

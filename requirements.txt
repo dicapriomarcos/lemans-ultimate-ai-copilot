@@ -1,0 +1,11 @@
+google-genai>=1.0.0
+edge-tts>=6.1.0
+sounddevice>=0.4.6
+miniaudio>=1.59
+numpy>=1.24.0
+pynput>=1.7.6
+pygame>=2.5.0
+requests>=2.31.0
+python-dotenv>=1.0.0
+rich>=13.7.0
+pytest>=8.0.0
